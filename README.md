@@ -35,7 +35,7 @@ Hi, my name is David Fattoni, an aspiring a Data Analyst focused on turning comp
 
 | *Project* | *Domain* | *Primary technique* | *Key takeaway* |
 | :--- | :--- | :--- | :--- |
-| [Brent crude volatility forecasting)[https://github.com/dfattoni1/brent_forecasting] | Finance & Trading | EGARCH | Developed a volatility forecast and assessed model performance through Value-at-Risk |
+| [Brent crude volatility forecasting](https://github.com/dfattoni1/brent_forecasting) | Finance & Trading | EGARCH | Developed a volatility forecast and assessed model performance through Value-at-Risk |
 | [Customer segmentation](https://github.com/dfattoni1/Customer_segmentation_unsupervised_learning) | Marketing | K-Prototypes Clustering | Identified 4 distinct customer segments from mixed-type data |
 | [US Insurance Cost Analysis](https://github.com/dfattoni1/US_insurance_cost_analysis) | Healthcare | Linear Regression | Predicted insurance costs with an R<sup>2</sup> of 0.877 on unseen data |
 | [SARIMA for time series](https://github.com/dfattoni1/SARIMA_time_series) | Manufacturing | SARIMA | Accurately predicted future trends in production, accounting for the trend and seasonality of the data |
