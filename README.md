@@ -13,6 +13,7 @@ Hi, my name is David Fattoni, an aspiring a Data Analyst focused on turning comp
 	- Statsmodels
 	- Matplotlib
 	- Seaborn
+   	- Arch
 - SQL
 - DAX
 
